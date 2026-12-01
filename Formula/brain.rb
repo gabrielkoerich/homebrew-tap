@@ -2,22 +2,22 @@
 class Brain < Formula
   desc "Knowledge base that you and your coding agents share, through MCP, a CLI or HTTP"
   homepage "https://brain.gabrielkoerich.com"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   # Releases build Apple silicon only
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.3/brain-aarch64-apple-darwin"
-      sha256 "e48868b8e10b3389bceae1b016c698dd5271bcf52dc514bc0d39bb45f202044e"
+      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.4/brain-aarch64-apple-darwin"
+      sha256 "7fb1cf3f51b121217e36ac8b709585c9893451a0dfaafeeec00a2bfd1d6ca4c6"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.3/brain-x86_64-unknown-linux-gnu"
-    sha256 "faccdebd3cd6f2dd035535006ae001c942f2e034bacf7a05ff62d4fe7d328b2b"
+    url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.4/brain-x86_64-unknown-linux-gnu"
+    sha256 "3dc89bf525df51bf524fdd162c9df485ba6beffca48350e8d1894ee2cc35e358"
   end
 
   head do
