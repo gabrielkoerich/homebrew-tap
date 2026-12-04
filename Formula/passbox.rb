@@ -1,22 +1,22 @@
 class Passbox < Formula
   desc "Password store that asks for a fingerprint before an agent reads a secret"
   homepage "https://github.com/gabrielkoerich/passbox"
-  version "2.5.1"
+  version "2.5.2"
   license "MIT"
 
   # Apple silicon only, since the Secure Enclave and Touch ID flow is built and tested there
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/gabrielkoerich/passbox/releases/download/v2.5.1/passbox-aarch64-apple-darwin.tar.gz"
-      sha256 "a93dd982d8dd19e94135891313c9ed4d96a6d8f0bf38760a4316d7f40d119f2c"
+      url "https://github.com/gabrielkoerich/passbox/releases/download/v2.5.2/passbox-aarch64-apple-darwin.tar.gz"
+      sha256 "580852a0247477d6a1169402171a63ea5af61e7f381e20c19bd634e559278116"
     end
   end
 
   # Linux builds without the host feature, so it carries no Enclave and no broker server
   on_linux do
-    url "https://github.com/gabrielkoerich/passbox/releases/download/v2.5.1/passbox-x86_64-unknown-linux-musl.tar.gz"
-    sha256 "5271104b92b9f3380d1f0c9a997e073951e53ab393dd7bcd738fc7a3e70d8c4f"
+    url "https://github.com/gabrielkoerich/passbox/releases/download/v2.5.2/passbox-x86_64-unknown-linux-musl.tar.gz"
+    sha256 "1b4b14c63051e50710327228bebd066561864e27c29b2da856177ef63225bc14"
   end
 
   # Source builds stay available for anyone who would rather compile what they can read
