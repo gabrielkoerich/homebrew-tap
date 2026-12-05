@@ -1,7 +1,7 @@
 class Shipcheck < Formula
   desc "Run your CI checks locally and post the result as the PR's required checks"
   homepage "https://shipcheck.run"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   depends_on "act"
@@ -11,23 +11,23 @@ class Shipcheck < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.5.0/shipcheck-aarch64-apple-darwin.tar.gz"
-      sha256 "0ef63739a475b20d9e6eaea342aaeb6d5d4ad09b1948bd7b5e6520e14d168892"
+      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.6.0/shipcheck-aarch64-apple-darwin.tar.gz"
+      sha256 "b29af1a2910efd19ec93469b06c21b0bb3441929cf8419c11fd6ba0045283de4"
     end
     on_intel do
-      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.5.0/shipcheck-x86_64-apple-darwin.tar.gz"
-      sha256 "75fd74aeaa3df5623772786b9581f4d3615a083cfa8d19cf590df6b49e7993c4"
+      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.6.0/shipcheck-x86_64-apple-darwin.tar.gz"
+      sha256 "273f0ccc136f2a187853f7965da10ec2aa84f92b7fc87f512cbfbfce6a560cc2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.5.0/shipcheck-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fc09e82cbcaa83ade25fcaaf9cebec83e6528819a30da9175bd4a0e69427d55a"
+      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.6.0/shipcheck-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "56e5471fae291053ca88f9f5d6c9aeb3c37d4a178d4c918f9a888d4e3bfb2e2f"
     end
     on_intel do
-      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.5.0/shipcheck-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f36ca330d7480a89a4bf0cfa231522d1e9413e9f7155c54a4cf54565ee9a1ce1"
+      url "https://github.com/gabrielkoerich/shipcheck/releases/download/v0.6.0/shipcheck-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "08023e6f7de35200a7ac3f6ceec3afa639c605e8f852a97fa35fef45010b59bb"
     end
   end
 
