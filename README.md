@@ -12,7 +12,7 @@ brew tap gabrielkoerich/tap
 
 ### Formulae
 
-- [`brain`](https://brain.gabrielkoerich.com) (`0.1.9`): Knowledge base that you and your coding agents share, through MCP, a CLI or HTTP
+- [`brain`](https://brain.gabrielkoerich.com) (`0.1.10`): Knowledge base that you and your coding agents share, through MCP, a CLI or HTTP
   - Install: `brew install brain`
 - [`orch`](https://github.com/gabrielkoerich/orch) (`0.122.6`): Multi-agent task orchestrator for AI coding agents (claude, codex, opencode)
   - Install: `brew install orch`
