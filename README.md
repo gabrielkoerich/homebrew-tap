@@ -26,7 +26,7 @@ brew tap gabrielkoerich/tap
   - Install: `brew install passbox`
   - Start service: `brew services start passbox`
   - Stop service: `brew services stop passbox`
-- [`reclaim`](https://github.com/gabrielkoerich/reclaim) (`unknown`): Free disk space on a developer Mac, with real sizes for copy-on-write clones
+- [`reclaim`](https://github.com/gabrielkoerich/reclaim) (`reclaim-aarch64-apple-darwin`): Free disk space on a developer Mac, with real sizes for copy-on-write clones
   - Install: `brew install reclaim`
 - [`shipcheck`](https://shipcheck.run) (`shipcheck-aarch64-apple-darwin`): Run your CI checks locally and post the result as the PR's required checks
   - Install: `brew install shipcheck`
