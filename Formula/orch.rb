@@ -1,10 +1,10 @@
 class Orch < Formula
   desc "Multi-agent task orchestrator for AI coding agents (claude, codex, opencode)"
   homepage "https://github.com/gabrielkoerich/orch"
-  version "0.123.7"
+  version "0.123.8"
   license "MIT"
-  url "https://github.com/gabrielkoerich/orch/releases/download/v0.123.7/orch-arm64"
-  sha256 "0e8127509af0646331225fa63919769d919ff10b76d0acdee73d2af863a0d9b9"
+  url "https://github.com/gabrielkoerich/orch/releases/download/v0.123.8/orch-arm64"
+  sha256 "8ddd12106069ab951461dd08d08bdab9515986491119f83634d69bbf0e91f3d2"
 
   depends_on arch: :arm64
   depends_on :macos
