@@ -2,26 +2,26 @@
 class Brain < Formula
   desc "Knowledge base that you and your coding agents share, through MCP, a CLI or HTTP"
   homepage "https://brain.gabrielkoerich.com"
-  version "0.1.32"
+  version "0.1.33"
   license "MIT"
 
   # Releases build Apple silicon only
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.32/brain-aarch64-apple-darwin"
-      sha256 "f9b8d98a3882927c053a04ba134e6cc5088b9277ca2a099d61f44dd71085a6eb"
+      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.33/brain-aarch64-apple-darwin"
+      sha256 "ce23771b9ca85bd9becfe6e648cf2cf34df5b7d523b5c57c176f8c3989c67787"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.32/brain-x86_64-unknown-linux-gnu"
-      sha256 "30e64dc35ffb085c7abf81dc7ebb7d18721111ca4c492ca62b1aa3437b9bb480"
+      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.33/brain-x86_64-unknown-linux-gnu"
+      sha256 "a089ce1a74ce246d30c85eeac0c73585a5fcca33d8dffb9447dc02925974135c"
     end
     on_arm do
-      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.32/brain-aarch64-unknown-linux-gnu"
-      sha256 "ef35e422d5f316511e175ca1abffa300003380499232a32958fbe96409df5fed"
+      url "https://github.com/gabrielkoerich/brain/releases/download/v0.1.33/brain-aarch64-unknown-linux-gnu"
+      sha256 "13b34ac872750c081f8dd01dfe5440a6fe6f9ba289f05c66669ebfe92e52bbdd"
     end
   end
 
